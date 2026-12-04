@@ -1,8 +1,8 @@
 {
   "variables": {
 
-    "vm_name": "packer-ubuntu-24.04.1-amd64",
-    "description": "Ubuntu 24.04.1 template.",
+    "vm_name": "packer-ubuntu-24.04.5-amd64",
+    "description": "Ubuntu 24.04.5 template.",
     "tags": "ubuntu;template",
     "hostname": "localhost",
     "domain": "",
@@ -10,7 +10,7 @@
     "cpus": "4",
     "sockets": "1",
 
-    "disk_size": "20",
+    "disk_size": "20480",
     "disk_controller": "scsi",
     "disk_thin": "true",
 
@@ -18,10 +18,9 @@
     "network_card": "virtio",
     "bridge": "{{env `PACKER_PROXMOX_BRIDGE`}}",
     
-
-    "iso_checksum": "e240e4b801f7bb68c20d1356b60968ad0c33a41d00d828e74ceb3364a0317be9",
-    "iso_name": "ubuntu-24.04.1-live-server-amd64.iso",
-    "iso_url": "https://releases.ubuntu.com/24.04/ubuntu-24.04.1-live-server-amd64.iso",
+    "iso_checksum": "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
+    "iso_name": "ubuntu-24.04.5-live-server-amd64.iso",
+    "iso_url": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5-live-server-amd64.iso",
     
     "ssh_username": "root",
     "ssh_password": "toor",
